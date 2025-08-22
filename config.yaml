@@ -1,0 +1,10 @@
+azure_devops:
+  organization: "client"
+  project: "Automated Release Quality Analysis"
+  ado_pat: "YOUR_NEW_PAT"
+  branch: "main"
+
+thresholds:
+  pass_rate: 95
+  coverage: 80
+  defects_per_kloc: 0.5

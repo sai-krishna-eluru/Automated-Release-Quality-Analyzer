@@ -1,0 +1,8 @@
+pandas
+requests
+pyyaml
+pyodbc
+sqlalchemy
+jinja2
+python-dotenv
+pytest
